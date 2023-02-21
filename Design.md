@@ -1,14 +1,38 @@
 # General Application Structure #
 
-DIAGRAM HERE
+![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/diagrams/exports/hermes-project-manager-diagrams.jpg)
 
 # Data Access Layer #
-The data access layer manages interactions between our application and the database, providing a layer of abstraction and separation of concerns. By separating business logic from the data access layer, our application becomes more modular and maintainable. The data access layer is implemented using the repository pattern, which provides a standardized interface for querying and updating the database.
+I have implemented a data access layer that manages interactions between the application and the database, providing a separation of concerns and a layer of abstraction. By separating the business logic from the data access layer, the application is made more modular and maintainable. The data access layer uses the repository pattern, which provides a standardized interface for querying and updating the database.
 
-The data access layer is responsible for handling database interactions, including querying the database, updating records, and handling transactions. It ensures that the business logic is not directly coupled to the database, making it easier to modify and maintain the application over time. Overall, the data access layer is a critical component of our software architecture that provides a clean separation of concerns and improves the modularity and maintainability of our application.
+The data access layer is responsible for handling all database interactions, such as querying the database, updating records, and managing transactions. By separating this logic from the business logic, the application becomes easier to modify and maintain over time. The data access layer is a critical component of my software architecture, providing a clean separation of concerns and improving the modularity and maintainability of the application.
+
 ## Entity Framework ##
-Entity Framework is an ORM framework that manages the interactions between our application and the database. It provides an easy-to-use way to handle database interactions and abstracts away the complexity of database queries. It also provides features such as change tracking and performance optimizations, making it a valuable tool in our software architecture.
+Using Entity Framework as an ORM framework allows for the management of the interactions between the application and the database. This framework provides a simple and straightforward approach to handling database interactions and removes the complexities of database queries. It also includes features for change tracking and performance optimizations, which can be valuable components of the software architecture.
+
 ### Entity Framework Class Diagram ###
 
-DIAGRAM HERE
+![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/diagrams/exports/hermes-project-manager-diagrams-EF_Core_Entities.jpg)
 
+### Database ###
+I've chosen to use SQLite as the database for this project because of its ease of use and the fact that it doesn't require any special setup. SQLite is a lightweight, serverless database that stores data in a single file, making it easy to deploy and manage. Because it's a self-contained database engine, there's no need to install and configure a separate database server, which makes development and deployment simpler and faster.
+
+In addition, for the size and time budget of this project, using a more complex database engine would be overkill. SQLite is well-suited for small to medium-sized applications, making it a good fit for my needs. While it may not offer the same level of scalability and performance as some of the more advanced database engines, it provides enough functionality to meet my requirements and can be easily replaced if needed in the future.
+
+Overall, I've chosen SQLite as the database engine for its ease of use, simplicity, and suitability for this project.
+
+# Business Logic Layer #
+TODO
+
+# Entities & Models #
+In this application, I use entities to facilitate communication between the data access layer, business logic, and the controller. Entities are objects that represent the data stored in the database, allowing me to abstract away the database complexity from the rest of the application. By using entities for internal communication, I can ensure that the data access layer and business logic interact in a standardized way, making the application more modular and maintainable.
+
+To facilitate external communication over the REST API, I use models to abstract away the internal logic. Models are objects that represent the data exchanged between the client and server over the REST API, allowing me to encapsulate the details of the internal logic. By using models for external communication, I ensure that the API is standardized and easy to use for external clients, without exposing the complexity of the internal logic.
+
+Overall, the application uses entities for internal communication and models for external communication, providing a clear separation of concerns and making it easier to modify and maintain the application over time.
+
+# REST Controllers #
+## Access Control ##
+As a self-hosted project with no intention of being made publicly available for multi-user usage, the REST API controllers in my application are not currently covered by access control. Since my application is not intended for multi-user access, I do not have to worry about users having access to sensitive data or functionality they should not have.
+## Swagger UI ##
+In my application, I am using Swagger UI to interact with the REST API controllers, which makes debugging and testing much easier. Swagger UI is an open-source tool that generates an interactive API documentation for developers, allowing them to test and explore the API endpoints directly from the browser. This helps to reduce the time and effort required for testing and debugging, as developers can easily make requests to the API and view the responses in real-time. By using Swagger UI, I am able to improve the efficiency of my development process and ensure the quality of my application's REST API.
