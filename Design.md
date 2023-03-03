@@ -33,6 +33,13 @@ To facilitate external communication over the REST API, I use models to abstract
 
 Overall, the application uses entities for internal communication and models for external communication, providing a clear separation of concerns and making it easier to modify and maintain the application over time.
 
+### Note to the implementation ###
+It is important to note that, while the use of models for external communication is recommended, it may not always be practical or necessary for all cases. In this particular project, due to its time scope and heavy data requirements, I have decided against using models for basic GET methods.
+
+Since there are no plans to extend the project in the future, the benefits of using models for these basic methods may not outweigh the additional time and effort required to implement them. However, it is still important to maintain a standardized and modular approach to the application's architecture, using entities for internal communication and models for external communication when it makes sense to do so.
+
+While the use of models for all external communication is recommended in general, it is important to consider the specific requirements and constraints of each project to determine the most appropriate approach. In cases where time or resource constraints make it impractical to fully implement all recommended practices, it is important to prioritize those that provide the greatest benefit to the project's functionality and maintainability.
+
 # REST Controllers #
 ## Access Control ##
 As a self-hosted project with no intention of being made publicly available for multi-user usage, the REST API controllers in my application are not currently covered by access control. Since my application is not intended for multi-user access, I do not have to worry about users having access to sensitive data or functionality they should not have.
