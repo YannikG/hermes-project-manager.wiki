@@ -38,3 +38,10 @@ Overall, the application uses entities for internal communication and models for
 As a self-hosted project with no intention of being made publicly available for multi-user usage, the REST API controllers in my application are not currently covered by access control. Since my application is not intended for multi-user access, I do not have to worry about users having access to sensitive data or functionality they should not have.
 ## Swagger UI ##
 In my application, I am using Swagger UI to interact with the REST API controllers, which makes debugging and testing much easier. Swagger UI is an open-source tool that generates an interactive API documentation for developers, allowing them to test and explore the API endpoints directly from the browser. This helps to reduce the time and effort required for testing and debugging, as developers can easily make requests to the API and view the responses in real-time. By using Swagger UI, I am able to improve the efficiency of my development process and ensure the quality of my application's REST API.
+
+## Create & Update Models ##
+Models for create and update operations are used for each entity in the REST API controllers. These models allow us to differentiate between the two types of operations and apply validation rules specific to each case. For example, when creating a new entity, we may require certain fields to be present and not allow certain fields to be modified. On the other hand, when updating an existing entity, we may allow some fields to be modified while others remain read-only.
+
+Using separate models for create and update operations ensures that the data being sent to the server is properly validated and that the appropriate actions are taken based on the type of operation being performed. This helps to maintain the integrity of our data and improve the functionality of our application.
+
+As this is a self-hosted project with no intention of being made publicly available for multi-user usage, security is not a major concern. However, using create and update models can still help to prevent errors and ensure the accuracy of the data being processed.
