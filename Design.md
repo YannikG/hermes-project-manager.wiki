@@ -22,7 +22,9 @@ In addition, for the size and time budget of this project, using a more complex 
 Overall, I've chosen SQLite as the database engine for its ease of use, simplicity, and suitability for this project.
 
 # Business Logic Layer #
-TODO
+The business logic layer in my application is handled by services for each entity. Services are responsible for implementing the business logic specific to each entity, such as validating user input, performing complex calculations, and enforcing business rules. By separating the business logic into services, I am able to keep the code modular and maintainable, while also reducing the complexity of the controllers.
+
+Each service is responsible for handling a specific entity, and implements the necessary methods for creating, reading, updating, and deleting data from the database. By encapsulating the business logic in services, I am able to ensure that the application logic is consistent and reusable across the different layers of the application. Services also enable me to implement business-specific functionality without impacting the overall architecture of the application.
 
 # Entities & Models #
 In this application, I use entities to facilitate communication between the data access layer, business logic, and the controller. Entities are objects that represent the data stored in the database, allowing me to abstract away the database complexity from the rest of the application. By using entities for internal communication, I can ensure that the data access layer and business logic interact in a standardized way, making the application more modular and maintainable.
