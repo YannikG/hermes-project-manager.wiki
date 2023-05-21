@@ -1,7 +1,10 @@
 # Home Screen #
+## Without Projects ##
+![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/img/screenshots/home_screenshot_without_projects.jpg)
+
+## With Projects ##
 ![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/img/screenshots/home_screenshot_with_projects.jpg)
 
-![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/img/screenshots/home_screenshot_without_projects.jpg)
 
 # Create new Project Screen #
 ![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/img/screenshots/new_project_screenshot.jpg)
