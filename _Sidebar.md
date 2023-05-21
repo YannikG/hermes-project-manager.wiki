@@ -1,4 +1,4 @@
   * [Home](./Home)
   * [Design](./Design)
-* [Fronted Pages](./Pages)
+* [Fronted Pages](./Frontend-Pages)
 
