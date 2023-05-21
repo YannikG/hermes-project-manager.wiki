@@ -12,7 +12,7 @@ This project was initiated as a school assignment at TSBE HF in Bern on February
 -	Implement a local hosting solution, requiring no setup for users.
 -	Develop a HERMES-friendly project timeline builder that allows for easy categorization and definition of project phases.
 -	Offer an API that allows for direct interaction with the application through Swagger UI.
-- Publish project on Docker Hub for easy installation.
+- Create a VueJS Frontend application with State Management (new with TSBE module "WEB Engineering I")
 
 ## Key Architecture Features
 The software architecture for this project is designed to ensure separation of concerns and maintainability. The business logic is separated from the data access layer using the Service-Repository pattern, which promotes modularity and allows for easier unit testing. The entity framework is used for data access, but the business logic interacts with it through repositories.
