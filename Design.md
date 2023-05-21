@@ -52,3 +52,16 @@ Models for create and update operations are used for each entity in the REST API
 Using separate models for create and update operations ensures that the data being sent to the server is properly validated and that the appropriate actions are taken based on the type of operation being performed. This helps to maintain the integrity of our data and improve the functionality of our application.
 
 As this is a self-hosted project with no intention of being made publicly available for multi-user usage, security is not a major concern. However, using create and update models can still help to prevent errors and ensure the accuracy of the data being processed.
+
+# Frontend (VueJS) #
+![](https://raw.githubusercontent.com/wiki/YannikG/hermes-project-manager/assets/img/screenshots/home_screenshot_with_projects.jpg)
+
+The frontend of the application is built using Vue.js, a widely adopted JavaScript framework for developing user interfaces. To enhance the visual design and layout, the application utilizes Picocss, a classless CSS framework known for its beautiful design and simplicity.
+
+## Key Features ##
+* Vue.js Framework: Vue.js is leveraged for its intuitive syntax, reactivity, and component-based architecture, enabling the creation of dynamic and responsive user interfaces.
+* Pinia Store: The Pinia Store serves as the centralized state management solution, providing a reactive store pattern for efficient data sharing and synchronization across components.
+* Integration with Existing API: The Vue.js frontend seamlessly integrates with the pre-built REST API, facilitating data retrieval and updates through asynchronous API requests.
+* Component-based Development: Following Vue.js best practices, the frontend is developed using reusable and modular components, promoting code reusability, maintainability, and scalability.
+* Routing: Vue Router is employed for managing application routing, allowing for the definition of different routes and their corresponding components.
+* Picocss: The frontend utilizes Picocss, a classless CSS framework known for its beautiful design and simplicity. Picocss provides a range of pre-styled components and layouts that enhance the visual appeal of the application.
